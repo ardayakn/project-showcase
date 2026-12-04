@@ -6,6 +6,12 @@ Bilgi Güvenliği Teknolojisi öğrencisi · Bandırma Onyedi Eylül Üniversite
 
 Ticari projelerin kaynakları özel depoda tutulur. Bu depo ürün tanıtımı ve güvenli ekran görüntülerini içerir.
 
+## CafeOS — POS
+
+![CafeOS — POS](cafeos.png)
+
+Ayrı yerel kopyada eksik giriş ve CSS yapılandırması tamamlandı. Lisans doğrulaması ve masaya örnek sipariş ekleme çalıştı. Görsel sentetik veriden; orijinal sisteme yazılmadı. Nginx işlemleri yerel kopyada devre dışı.
+
 ## Emir Motor ERP ve katalog
 
 ![Emir Motor ERP ve katalog](emirmotor.png)
